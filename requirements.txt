@@ -1,0 +1,4 @@
+django
+djangorestframework
+psycopg2-binary
+django-prometheus==2.3.1
