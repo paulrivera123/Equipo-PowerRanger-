@@ -58,8 +58,8 @@ deactivate -nondestructive
 $VIRTUAL_ENV = $BASE_DIR
 $env:VIRTUAL_ENV = $VIRTUAL_ENV
 
-if ("Victor" -ne "") {
-    $env:VIRTUAL_ENV_PROMPT = "Victor"
+if ("VictorTeam" -ne "") {
+    $env:VIRTUAL_ENV_PROMPT = "VictorTeam"
 }
 else {
     $env:VIRTUAL_ENV_PROMPT = $( Split-Path $env:VIRTUAL_ENV -Leaf )

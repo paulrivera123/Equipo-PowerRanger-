@@ -1,0 +1,29 @@
+image: python:3.11
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+
+cache:
+  paths:
+    - .cache/pip
+
+stages:
+  - lint
+
+before_script:
+  - python --version
+  - pip install --upgrade pip
+  - pip install flake8 isort
+
+lint-job:
+  stage: lint
+  script:
+    - echo "Verificando orden de importaciones con isort..."
+    - isort --check-only --profile black .
+    - echo "Ejecutando análisis estático con flake8..."
+    - flake8 .
+  only:
+    - main
+    - develop
+  except:
+    - tags

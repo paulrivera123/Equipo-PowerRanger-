@@ -1,0 +1,15 @@
+[flake8]
+max-line-length = 88
+exclude = 
+    .git,
+    __pycache__,
+    */migrations/*,
+    .venv,
+    venv,
+    .env,
+    .eggs,
+    *.egg
+max-complexity = 10
+ignore = 
+    W503,  # conflicto con black
+    E203   # también por black
